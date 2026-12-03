@@ -1,0 +1,32 @@
+{
+  "base": {
+    "model": "qwen2.5-7b-instruct-awq",
+    "total_eval": 120,
+    "overall_task_accuracy": 0.8667,
+    "no_hallucination_rate": 1.0,
+    "json_format_accuracy": 1.0,
+    "sql_execution_accuracy": 1.0,
+    "citation_grounding_accuracy": 0.8,
+    "refusal_accuracy": 1.0
+  },
+  "sft": {
+    "model": "sft_agent",
+    "total_eval": 120,
+    "overall_task_accuracy": 0.9583,
+    "no_hallucination_rate": 0.9917,
+    "json_format_accuracy": 1.0,
+    "sql_execution_accuracy": 1.0,
+    "citation_grounding_accuracy": 0.8333,
+    "refusal_accuracy": 1.0
+  },
+  "dpo": {
+    "model": "dpo_agent",
+    "total_eval": 120,
+    "overall_task_accuracy": 0.8917,
+    "no_hallucination_rate": 0.9917,
+    "json_format_accuracy": 0.9861,
+    "sql_execution_accuracy": 1.0,
+    "citation_grounding_accuracy": 0.9667,
+    "refusal_accuracy": 0.9
+  }
+}

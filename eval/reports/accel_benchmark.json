@@ -1,0 +1,345 @@
+{
+  "reranker": {
+    "pytorch_fp16": {
+      "vram_mib": 1772.0,
+      "grid": [
+        {
+          "batch_size": 1,
+          "seq_len": 128,
+          "p50_ms": 10.901,
+          "p99_ms": 23.953,
+          "mean_ms": 11.635,
+          "throughput_qps": 85.95
+        },
+        {
+          "batch_size": 1,
+          "seq_len": 512,
+          "p50_ms": 11.844,
+          "p99_ms": 26.978,
+          "mean_ms": 13.582,
+          "throughput_qps": 73.62
+        },
+        {
+          "batch_size": 8,
+          "seq_len": 128,
+          "p50_ms": 17.685,
+          "p99_ms": 23.456,
+          "mean_ms": 18.987,
+          "throughput_qps": 421.34
+        },
+        {
+          "batch_size": 8,
+          "seq_len": 512,
+          "p50_ms": 66.433,
+          "p99_ms": 67.76,
+          "mean_ms": 66.664,
+          "throughput_qps": 120.0
+        },
+        {
+          "batch_size": 32,
+          "seq_len": 128,
+          "p50_ms": 63.532,
+          "p99_ms": 65.425,
+          "mean_ms": 63.613,
+          "throughput_qps": 503.04
+        },
+        {
+          "batch_size": 32,
+          "seq_len": 512,
+          "p50_ms": 275.403,
+          "p99_ms": 276.173,
+          "mean_ms": 275.412,
+          "throughput_qps": 116.19
+        }
+      ]
+    },
+    "onnx_cuda": {
+      "artifact": "bge_reranker_fp16.onnx",
+      "vram_mib": 2070.0,
+      "grid": [
+        {
+          "batch_size": 1,
+          "seq_len": 128,
+          "p50_ms": 10.765,
+          "p99_ms": 17.623,
+          "mean_ms": 11.89,
+          "throughput_qps": 84.11
+        },
+        {
+          "batch_size": 1,
+          "seq_len": 512,
+          "p50_ms": 16.193,
+          "p99_ms": 23.215,
+          "mean_ms": 16.803,
+          "throughput_qps": 59.51
+        },
+        {
+          "batch_size": 8,
+          "seq_len": 128,
+          "p50_ms": 21.03,
+          "p99_ms": 21.901,
+          "mean_ms": 21.1,
+          "throughput_qps": 379.15
+        },
+        {
+          "batch_size": 8,
+          "seq_len": 512,
+          "p50_ms": 109.947,
+          "p99_ms": 110.971,
+          "mean_ms": 110.004,
+          "throughput_qps": 72.72
+        },
+        {
+          "batch_size": 32,
+          "seq_len": 128,
+          "p50_ms": 73.855,
+          "p99_ms": 74.433,
+          "mean_ms": 73.924,
+          "throughput_qps": 432.88
+        },
+        {
+          "batch_size": 32,
+          "seq_len": 512,
+          "p50_ms": 453.815,
+          "p99_ms": 454.407,
+          "mean_ms": 453.848,
+          "throughput_qps": 70.51
+        }
+      ]
+    },
+    "tensorrt_fp16": {
+      "artifact": "bge_reranker_fp16.engine",
+      "vram_mib": 1336.0,
+      "grid": [
+        {
+          "batch_size": 1,
+          "seq_len": 128,
+          "p50_ms": 5.639,
+          "p99_ms": 6.244,
+          "mean_ms": 5.723,
+          "throughput_qps": 174.75
+        },
+        {
+          "batch_size": 1,
+          "seq_len": 512,
+          "p50_ms": 8.9,
+          "p99_ms": 10.716,
+          "mean_ms": 8.978,
+          "throughput_qps": 111.38
+        },
+        {
+          "batch_size": 8,
+          "seq_len": 128,
+          "p50_ms": 11.756,
+          "p99_ms": 12.38,
+          "mean_ms": 11.81,
+          "throughput_qps": 677.41
+        },
+        {
+          "batch_size": 8,
+          "seq_len": 512,
+          "p50_ms": 45.54,
+          "p99_ms": 46.307,
+          "mean_ms": 45.615,
+          "throughput_qps": 175.38
+        },
+        {
+          "batch_size": 32,
+          "seq_len": 128,
+          "p50_ms": 41.485,
+          "p99_ms": 42.11,
+          "mean_ms": 41.512,
+          "throughput_qps": 770.86
+        },
+        {
+          "batch_size": 32,
+          "seq_len": 512,
+          "p50_ms": 200.164,
+          "p99_ms": 200.7,
+          "mean_ms": 200.154,
+          "throughput_qps": 159.88
+        }
+      ]
+    }
+  },
+  "embedding": {
+    "pytorch_fp16": {
+      "vram_mib": 1700.0,
+      "grid": [
+        {
+          "batch_size": 1,
+          "seq_len": 128,
+          "p50_ms": 10.395,
+          "p99_ms": 25.44,
+          "mean_ms": 11.958,
+          "throughput_qps": 83.62
+        },
+        {
+          "batch_size": 1,
+          "seq_len": 512,
+          "p50_ms": 11.517,
+          "p99_ms": 20.942,
+          "mean_ms": 12.367,
+          "throughput_qps": 80.86
+        },
+        {
+          "batch_size": 8,
+          "seq_len": 128,
+          "p50_ms": 17.435,
+          "p99_ms": 21.818,
+          "mean_ms": 17.865,
+          "throughput_qps": 447.8
+        },
+        {
+          "batch_size": 8,
+          "seq_len": 512,
+          "p50_ms": 66.985,
+          "p99_ms": 68.11,
+          "mean_ms": 67.22,
+          "throughput_qps": 119.01
+        },
+        {
+          "batch_size": 32,
+          "seq_len": 128,
+          "p50_ms": 64.21,
+          "p99_ms": 65.886,
+          "mean_ms": 64.444,
+          "throughput_qps": 496.55
+        },
+        {
+          "batch_size": 32,
+          "seq_len": 512,
+          "p50_ms": 276.834,
+          "p99_ms": 278.247,
+          "mean_ms": 276.883,
+          "throughput_qps": 115.57
+        }
+      ]
+    },
+    "onnx_cuda": {
+      "artifact": "bge_m3_fp16.onnx",
+      "vram_mib": 2066.0,
+      "grid": [
+        {
+          "batch_size": 1,
+          "seq_len": 128,
+          "p50_ms": 9.163,
+          "p99_ms": 20.047,
+          "mean_ms": 11.219,
+          "throughput_qps": 89.14
+        },
+        {
+          "batch_size": 1,
+          "seq_len": 512,
+          "p50_ms": 16.58,
+          "p99_ms": 22.865,
+          "mean_ms": 17.797,
+          "throughput_qps": 56.19
+        },
+        {
+          "batch_size": 8,
+          "seq_len": 128,
+          "p50_ms": 21.37,
+          "p99_ms": 22.471,
+          "mean_ms": 21.434,
+          "throughput_qps": 373.24
+        },
+        {
+          "batch_size": 8,
+          "seq_len": 512,
+          "p50_ms": 110.31,
+          "p99_ms": 111.08,
+          "mean_ms": 110.385,
+          "throughput_qps": 72.47
+        },
+        {
+          "batch_size": 32,
+          "seq_len": 128,
+          "p50_ms": 74.123,
+          "p99_ms": 74.65,
+          "mean_ms": 74.168,
+          "throughput_qps": 431.46
+        },
+        {
+          "batch_size": 32,
+          "seq_len": 512,
+          "p50_ms": 454.12,
+          "p99_ms": 454.729,
+          "mean_ms": 454.038,
+          "throughput_qps": 70.48
+        }
+      ]
+    },
+    "tensorrt_fp16": {
+      "artifact": "bge_m3_fp16.engine",
+      "vram_mib": 1342.0,
+      "grid": [
+        {
+          "batch_size": 1,
+          "seq_len": 128,
+          "p50_ms": 8.201,
+          "p99_ms": 9.504,
+          "mean_ms": 8.169,
+          "throughput_qps": 122.41
+        },
+        {
+          "batch_size": 1,
+          "seq_len": 512,
+          "p50_ms": 9.138,
+          "p99_ms": 9.963,
+          "mean_ms": 9.169,
+          "throughput_qps": 109.06
+        },
+        {
+          "batch_size": 8,
+          "seq_len": 128,
+          "p50_ms": 11.428,
+          "p99_ms": 11.925,
+          "mean_ms": 11.475,
+          "throughput_qps": 697.17
+        },
+        {
+          "batch_size": 8,
+          "seq_len": 512,
+          "p50_ms": 44.758,
+          "p99_ms": 45.661,
+          "mean_ms": 44.862,
+          "throughput_qps": 178.32
+        },
+        {
+          "batch_size": 32,
+          "seq_len": 128,
+          "p50_ms": 40.681,
+          "p99_ms": 41.001,
+          "mean_ms": 40.723,
+          "throughput_qps": 785.79
+        },
+        {
+          "batch_size": 32,
+          "seq_len": 512,
+          "p50_ms": 190.963,
+          "p99_ms": 191.291,
+          "mean_ms": 190.976,
+          "throughput_qps": 167.56
+        }
+      ]
+    }
+  },
+  "mrr_parity": {
+    "queries": 20,
+    "onnx_cuda": {
+      "mrr_at_5_vs_pt": 1.0,
+      "top1_agreement": 1.0,
+      "top5_jaccard_overlap": 1.0,
+      "e2e_p50_ms": 239.55,
+      "e2e_p99_ms": 1523.46
+    },
+    "tensorrt_fp16": {
+      "mrr_at_5_vs_pt": 1.0,
+      "top1_agreement": 1.0,
+      "top5_jaccard_overlap": 0.99,
+      "e2e_p50_ms": 118.15,
+      "e2e_p99_ms": 148.69
+    }
+  }
+}

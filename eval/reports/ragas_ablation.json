@@ -1,0 +1,72 @@
+[
+  {
+    "config": "baseline_dense",
+    "ragas_samples": 70,
+    "faithfulness": 0.7886,
+    "answer_relevancy": 0.8332,
+    "context_precision": 0.6667,
+    "context_recall": 0.7905,
+    "doc_hit_rate": 0.7857,
+    "citation_grounding": 0.7571,
+    "tool_accuracy": 0.1333,
+    "refusal_accuracy": 0.8,
+    "latency_p50_ms": 4295.5,
+    "latency_p99_ms": 7520.0
+  },
+  {
+    "config": "hybrid_rerank",
+    "ragas_samples": 70,
+    "faithfulness": 0.8741,
+    "answer_relevancy": 0.842,
+    "context_precision": 0.6976,
+    "context_recall": 0.8238,
+    "doc_hit_rate": 0.8,
+    "citation_grounding": 0.8,
+    "tool_accuracy": 0.0667,
+    "refusal_accuracy": 0.8667,
+    "latency_p50_ms": 4507.0,
+    "latency_p99_ms": 7732.7
+  },
+  {
+    "config": "crag_langgraph_mcp",
+    "ragas_samples": 70,
+    "faithfulness": 0.8506,
+    "answer_relevancy": 0.783,
+    "context_precision": 0.7706,
+    "context_recall": 0.8857,
+    "doc_hit_rate": 0.8,
+    "citation_grounding": 0.6714,
+    "tool_accuracy": 0.5333,
+    "refusal_accuracy": 1.0,
+    "latency_p50_ms": 6524.6,
+    "latency_p99_ms": 12727.1
+  },
+  {
+    "config": "crag_langgraph_mcp_sft",
+    "ragas_samples": 70,
+    "faithfulness": 0.6473,
+    "answer_relevancy": 0.5651,
+    "context_precision": 0.7431,
+    "context_recall": 0.9048,
+    "doc_hit_rate": 0.7714,
+    "citation_grounding": 0.9857,
+    "tool_accuracy": 0.5333,
+    "refusal_accuracy": 1.0,
+    "latency_p50_ms": 8245.2,
+    "latency_p99_ms": 21815.2
+  },
+  {
+    "config": "crag_langgraph_mcp_dpo",
+    "ragas_samples": 70,
+    "faithfulness": 0.8838,
+    "answer_relevancy": 0.8524,
+    "context_precision": 0.7697,
+    "context_recall": 0.8531,
+    "doc_hit_rate": 0.8,
+    "citation_grounding": 0.8857,
+    "tool_accuracy": 0.6,
+    "refusal_accuracy": 0.8,
+    "latency_p50_ms": 8407.9,
+    "latency_p99_ms": 17750.5
+  }
+]

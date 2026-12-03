@@ -1,0 +1,450 @@
+[
+  {
+    "arxiv_id": "2405.14831",
+    "slug": "agent_survey_wang_2024",
+    "title": "A Survey on Large Language Model based Autonomous Agents",
+    "file": "agent_survey_wang_2024_2405.14831.pdf",
+    "bytes": 3404698,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2308.08155",
+    "slug": "autogen_wu_2023",
+    "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+    "file": "autogen_wu_2023_2308.08155.pdf",
+    "bytes": 3571809,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2306.00978",
+    "slug": "awq_lin_2023",
+    "title": "AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration",
+    "file": "awq_lin_2023_2306.00978.pdf",
+    "bytes": 19804976,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2402.03216",
+    "slug": "bge_m3_chen_2024",
+    "title": "BGE M3-Embedding: Multi-Lingual, Multi-Functionality, Multi-Granularity Text Embeddings",
+    "file": "bge_m3_chen_2024_2402.03216.pdf",
+    "bytes": 754673,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2310.06839",
+    "slug": "bm25_dense_rrf_study",
+    "title": "In-Context Retrieval-Augmented Language Models",
+    "file": "bm25_dense_rrf_study_2310.06839.pdf",
+    "bytes": 2530020,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2403.10131",
+    "slug": "colbert_v2_rerank",
+    "title": "RankRAG: Unifying Context Ranking with Retrieval-Augmented Generation",
+    "file": "colbert_v2_rerank_2403.10131.pdf",
+    "bytes": 784351,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2112.01488",
+    "slug": "colbertv2_santhanam_2021",
+    "title": "ColBERTv2: Effective and Efficient Retrieval via Lightweight Late Interaction",
+    "file": "colbertv2_santhanam_2021_2112.01488.pdf",
+    "bytes": 1081592,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2401.15884",
+    "slug": "crag_yan_2024",
+    "title": "Corrective Retrieval Augmented Generation",
+    "file": "crag_yan_2024_2401.15884.pdf",
+    "bytes": 667756,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2401.13649",
+    "slug": "critique_llm_agents",
+    "title": "CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing",
+    "file": "critique_llm_agents_2401.13649.pdf",
+    "bytes": 4564902,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2405.04434",
+    "slug": "deepseek_v2_2024",
+    "title": "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model",
+    "file": "deepseek_v2_2024_2405.04434.pdf",
+    "bytes": 1586880,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2412.19437",
+    "slug": "deepseek_v3_2024",
+    "title": "DeepSeek-V3 Technical Report",
+    "file": "deepseek_v3_2024_2412.19437.pdf",
+    "bytes": 1887366,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2305.18290",
+    "slug": "dpo_rafailov_2023",
+    "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+    "file": "dpo_rafailov_2023_2305.18290.pdf",
+    "bytes": 1299212,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2403.02310",
+    "slug": "eagle_li_2024",
+    "title": "EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty",
+    "file": "eagle_li_2024_2403.02310.pdf",
+    "bytes": 1945812,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2305.06983",
+    "slug": "flare_jiang_2023",
+    "title": "Active Retrieval Augmented Generation (FLARE)",
+    "file": "flare_jiang_2023_2305.06983.pdf",
+    "bytes": 850866,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2307.08691",
+    "slug": "flashattention2_dao_2023",
+    "title": "FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning",
+    "file": "flashattention2_dao_2023_2307.08691.pdf",
+    "bytes": 1660578,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2407.08608",
+    "slug": "flashattention3_shah_2024",
+    "title": "FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision",
+    "file": "flashattention3_shah_2024_2407.08608.pdf",
+    "bytes": 1096663,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2205.14135",
+    "slug": "flashattention_dao_2022",
+    "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+    "file": "flashattention_dao_2022_2205.14135.pdf",
+    "bytes": 2630825,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2312.11805",
+    "slug": "gemini_team_2023",
+    "title": "Gemini: A Family of Highly Capable Multimodal Models",
+    "file": "gemini_team_2023_2312.11805.pdf",
+    "bytes": 27484659,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2402.01680",
+    "slug": "gorilla_patil_2023",
+    "title": "Gorilla: Large Language Model Connected with Massive APIs",
+    "file": "gorilla_patil_2023_2402.01680.pdf",
+    "bytes": 1243493,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2210.17323",
+    "slug": "gptq_frantar_2022",
+    "title": "GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers",
+    "file": "gptq_frantar_2022_2210.17323.pdf",
+    "bytes": 521818,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2305.13245",
+    "slug": "gqa_ainslie_2023",
+    "title": "GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints",
+    "file": "gqa_ainslie_2023_2305.13245.pdf",
+    "bytes": 269116,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2404.16130",
+    "slug": "graphrag_edge_2024",
+    "title": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
+    "file": "graphrag_edge_2024_2404.16130.pdf",
+    "bytes": 6893854,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2407.01219",
+    "slug": "hybrid_rag_sarmah_2024",
+    "title": "HybridRAG: Integrating Knowledge Graphs and Vector Retrieval Augmented Generation",
+    "file": "hybrid_rag_sarmah_2024_2407.01219.pdf",
+    "bytes": 914162,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2212.10496",
+    "slug": "hyde_gao_2022",
+    "title": "Precise Zero-Shot Dense Retrieval without Relevance Labels (HyDE)",
+    "file": "hyde_gao_2022_2212.10496.pdf",
+    "bytes": 424964,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2402.01306",
+    "slug": "kto_ethayarajh_2024",
+    "title": "KTO: Model Alignment as Prospect Theoretic Optimization",
+    "file": "kto_ethayarajh_2024_2402.01306.pdf",
+    "bytes": 929595,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2307.09288",
+    "slug": "llama2_touvron_2023",
+    "title": "Llama 2: Open Foundation and Fine-Tuned Chat Models",
+    "file": "llama2_touvron_2023_2307.09288.pdf",
+    "bytes": 13661300,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2407.21783",
+    "slug": "llama3_herd_2024",
+    "title": "The Llama 3 Herd of Models",
+    "file": "llama3_herd_2024_2407.21783.pdf",
+    "bytes": 9833173,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2312.17025",
+    "slug": "llm_compiler_kim_2023",
+    "title": "An LLM Compiler for Parallel Function Calling",
+    "file": "llm_compiler_kim_2023_2312.17025.pdf",
+    "bytes": 1423836,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2406.15319",
+    "slug": "long_rag_jiang_2024",
+    "title": "LongRAG: Enhancing Retrieval-Augmented Generation with Long-context LLMs",
+    "file": "long_rag_jiang_2024_2406.15319.pdf",
+    "bytes": 2322560,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2106.09685",
+    "slug": "lora_hu_2021",
+    "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+    "file": "lora_hu_2021_2106.09685.pdf",
+    "bytes": 1609513,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2312.00752",
+    "slug": "mamba_gu_2023",
+    "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+    "file": "mamba_gu_2023_2312.00752.pdf",
+    "bytes": 1168615,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2401.08671",
+    "slug": "medusa_cai_2024",
+    "title": "Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads",
+    "file": "medusa_cai_2024_2401.08671.pdf",
+    "bytes": 1881736,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2310.08560",
+    "slug": "memgpt_packer_2023",
+    "title": "MemGPT: Towards LLMs as Operating Systems",
+    "file": "memgpt_packer_2023_2310.08560.pdf",
+    "bytes": 663708,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2308.00352",
+    "slug": "metagpt_hong_2023",
+    "title": "MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework",
+    "file": "metagpt_hong_2023_2308.00352.pdf",
+    "bytes": 16753634,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2403.07691",
+    "slug": "orpo_hong_2024",
+    "title": "ORPO: Monolithic Preference Optimization without Reference Model",
+    "file": "orpo_hong_2024_2403.07691.pdf",
+    "bytes": 1395389,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2404.11584",
+    "slug": "osworld_xie_2024",
+    "title": "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks",
+    "file": "osworld_xie_2024_2404.11584.pdf",
+    "bytes": 1655906,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2404.14219",
+    "slug": "phi3_technical_report",
+    "title": "Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone",
+    "file": "phi3_technical_report_2404.14219.pdf",
+    "bytes": 3908493,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2305.14314",
+    "slug": "qlora_dettmers_2023",
+    "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+    "file": "qlora_dettmers_2023_2305.14314.pdf",
+    "bytes": 1065470,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2412.15115",
+    "slug": "qwen25_technical_report",
+    "title": "Qwen2.5 Technical Report",
+    "file": "qwen25_technical_report_2412.15115.pdf",
+    "bytes": 1938604,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2407.10671",
+    "slug": "qwen2_technical_report",
+    "title": "Qwen2 Technical Report",
+    "file": "qwen2_technical_report_2407.10671.pdf",
+    "bytes": 493144,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2005.11401",
+    "slug": "rag_lewis_2020",
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "file": "rag_lewis_2020_2005.11401.pdf",
+    "bytes": 885323,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2312.10997",
+    "slug": "rag_survey_gao_2023",
+    "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+    "file": "rag_survey_gao_2023_2312.10997.pdf",
+    "bytes": 1662567,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2309.01431",
+    "slug": "ragas_es_2023",
+    "title": "RAGAS: Automated Evaluation of Retrieval Augmented Generation",
+    "file": "ragas_es_2023_2309.01431.pdf",
+    "bytes": 646158,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2401.18059",
+    "slug": "raptor_sarthi_2024",
+    "title": "RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval",
+    "file": "raptor_sarthi_2024_2401.18059.pdf",
+    "bytes": 2547113,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2210.03629",
+    "slug": "react_yao_2022",
+    "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "file": "react_yao_2022_2210.03629.pdf",
+    "bytes": 633805,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2303.11366",
+    "slug": "reflexion_shinn_2023",
+    "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+    "file": "reflexion_shinn_2023_2303.11366.pdf",
+    "bytes": 591097,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2401.15077",
+    "slug": "sarathi_serve_agrawal_2024",
+    "title": "Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve",
+    "file": "sarathi_serve_agrawal_2024_2401.15077.pdf",
+    "bytes": 1865998,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2310.11511",
+    "slug": "self_rag_asai_2023",
+    "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+    "file": "self_rag_asai_2023_2310.11511.pdf",
+    "bytes": 1405127,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2405.14734",
+    "slug": "simpo_meng_2024",
+    "title": "SimPO: Simple Preference Optimization with a Reference-Free Reward",
+    "file": "simpo_meng_2024_2405.14734.pdf",
+    "bytes": 1315763,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2211.10438",
+    "slug": "smoothquant_xiao_2022",
+    "title": "SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models",
+    "file": "smoothquant_xiao_2022_2211.10438.pdf",
+    "bytes": 5378996,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2211.17192",
+    "slug": "speculative_decoding_leviathan_2022",
+    "title": "Fast Inference from Transformers via Speculative Decoding",
+    "file": "speculative_decoding_leviathan_2022_2211.17192.pdf",
+    "bytes": 574982,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2309.17453",
+    "slug": "streamingllm_xiao_2023",
+    "title": "Efficient Streaming Language Models with Attention Sinks",
+    "file": "streamingllm_xiao_2023_2309.17453.pdf",
+    "bytes": 16952848,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2406.04692",
+    "slug": "swe_agent_yang_2024",
+    "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+    "file": "swe_agent_yang_2024_2406.04692.pdf",
+    "bytes": 1157463,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2302.04761",
+    "slug": "toolformer_schick_2023",
+    "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+    "file": "toolformer_schick_2023_2302.04761.pdf",
+    "bytes": 657966,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2305.10601",
+    "slug": "tot_yao_2023",
+    "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+    "file": "tot_yao_2023_2305.10601.pdf",
+    "bytes": 799685,
+    "status": "downloaded"
+  },
+  {
+    "arxiv_id": "2309.06180",
+    "slug": "vllm_pagedattention_kwon_2023",
+    "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention (vLLM)",
+    "file": "vllm_pagedattention_kwon_2023_2309.06180.pdf",
+    "bytes": 1459631,
+    "status": "downloaded"
+  }
+]

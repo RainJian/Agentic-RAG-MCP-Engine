@@ -1,0 +1,37 @@
+# Python & venv
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Local private planning notes (keep local only)
+项目计划书.md
+
+# Data, storage, generated datasets & large binaries
+data/qdrant_storage/
+data/raw_docs/*.pdf
+data/processed/
+data/dpo_dataset/
+data/sandbox_runs/
+data/analytics.duckdb
+*.duckdb*
+inference_accel/artifacts/
+alignment/checkpoints/
+*.onnx
+*.onnx.data
+*.engine
+*.plan
+*.safetensors
+*.bin
+
+# Logs, IDE & OS
+logs/
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env

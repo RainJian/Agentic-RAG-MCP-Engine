@@ -1,0 +1,65 @@
+# Agentic-RAG-MCP-Engine 全局配置（所有存储与缓存均位于 D 盘）
+
+project:
+  name: Agentic-RAG-MCP-Engine
+  root_dir: /mnt/d/Agentic-RAG-MCP-Engine
+
+cache:
+  hf_home: /mnt/d/AI_Cache/huggingface
+  torch_home: /mnt/d/AI_Cache/torch
+  pip_cache: /mnt/d/AI_Cache/pip
+  uv_cache: /mnt/d/AI_Cache/uv
+  uv_python_dir: /mnt/d/AI_Cache/uv_python
+  hf_endpoint: https://hf-mirror.com
+
+llm:
+  base_model_path: /home/j7805/llm_plan/models/qwen2.5-7b-instruct-awq
+  safetensors_model_path: /home/j7805/llm_plan/models/qwen2.5-7b-instruct-safetensors
+  vllm_base_url: http://127.0.0.1:8000/v1
+  model_name: qwen2.5-7b-instruct-awq
+  sft_lora_adapter_path: /mnt/d/Agentic-RAG-MCP-Engine/alignment/checkpoints/sft_lora
+  lora_adapter_path: /mnt/d/Agentic-RAG-MCP-Engine/alignment/checkpoints/dpo_lora
+
+models:
+  embedding_repo: BAAI/bge-m3
+  embedding_path: /mnt/d/AI_Models/bge-m3
+  reranker_repo: BAAI/bge-reranker-v2-m3
+  reranker_path: /mnt/d/AI_Models/bge-reranker-v2-m3
+  device: cuda
+  use_fp16: true
+  accel_backend: tensorrt   # pytorch | onnx | tensorrt
+  onnx_dir: /mnt/d/Agentic-RAG-MCP-Engine/inference_accel/artifacts/onnx
+  trt_dir: /mnt/d/Agentic-RAG-MCP-Engine/inference_accel/artifacts/trt
+
+qdrant:
+  host: 127.0.0.1
+  port: 6333
+  grpc_port: 6334
+  collection_name: agentic_rag_hybrid
+  storage_path: /mnt/d/Agentic-RAG-MCP-Engine/data/qdrant_storage
+  dense_dim: 1024
+
+ingestion:
+  raw_docs_dir: /mnt/d/Agentic-RAG-MCP-Engine/data/raw_docs
+  processed_dir: /mnt/d/Agentic-RAG-MCP-Engine/data/processed
+  child_chunk_tokens: 256
+  child_overlap_tokens: 32
+  parent_chunk_tokens: 768
+  parent_overlap_tokens: 96
+  batch_size: 16
+
+retrieval:
+  dense_top_k: 20
+  sparse_top_k: 20
+  rrf_k: 60
+  rerank_top_k: 5
+  min_rerank_score: 0.15
+
+mcp:
+  rag_port: 8101
+  sandbox_port: 8102
+  sql_port: 8103
+
+api:
+  host: 127.0.0.1
+  port: 8080

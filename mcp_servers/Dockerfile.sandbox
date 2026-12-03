@@ -1,0 +1,6 @@
+FROM python:3.11-slim
+
+RUN pip install --no-cache-dir -i https://mirrors.aliyun.com/pypi/simple/ \
+    numpy pandas matplotlib
+
+WORKDIR /workspace

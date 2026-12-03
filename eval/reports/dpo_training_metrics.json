@@ -1,0 +1,25 @@
+{
+  "train_loss": 0.0537,
+  "eval_metrics": {
+    "eval_loss": 0.0011,
+    "eval_runtime": 156.6614,
+    "eval_samples_per_second": 0.728,
+    "eval_steps_per_second": 0.364,
+    "eval_entropy": 0.4766,
+    "eval_num_tokens": 1367077.0,
+    "eval_logits/chosen": -0.9018,
+    "eval_logits/rejected": -0.4229,
+    "eval_mean_token_accuracy": 0.8139,
+    "eval_rewards/chosen": 5.4601,
+    "eval_rewards/rejected": -5.2342,
+    "eval_rewards/accuracies": 1.0,
+    "eval_rewards/margins": 10.6943,
+    "eval_logps/chosen": -76.3435,
+    "eval_logps/rejected": -167.575,
+    "epoch": 1.0
+  },
+  "peak_vram_gb": 11.09,
+  "train_samples": 1200,
+  "eval_samples": 120,
+  "adapter_dir": "/mnt/d/Agentic-RAG-MCP-Engine/alignment/checkpoints/dpo_lora"
+}

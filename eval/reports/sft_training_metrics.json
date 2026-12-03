@@ -1,0 +1,17 @@
+{
+  "train_loss": 0.2759,
+  "eval_metrics": {
+    "eval_loss": 0.0405,
+    "eval_runtime": 43.7815,
+    "eval_samples_per_second": 2.604,
+    "eval_steps_per_second": 1.302,
+    "eval_entropy": 0.0462,
+    "eval_mean_token_accuracy": 0.9923,
+    "eval_num_tokens": 707477.0,
+    "epoch": 1.0
+  },
+  "peak_vram_gb": 9.36,
+  "train_samples": 1200,
+  "eval_samples": 120,
+  "adapter_dir": "/mnt/d/Agentic-RAG-MCP-Engine/alignment/checkpoints/sft_lora"
+}
